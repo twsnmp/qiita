@@ -7,8 +7,8 @@ tags:
   - drawio
   - ネットワーク構成図
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-26T05:32:43+09:00'
+id: 65af2c578f4828eaedfe
 organization_url_name: null
 slide: false
 ignorePublish: false
