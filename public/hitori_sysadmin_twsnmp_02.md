@@ -32,6 +32,10 @@ agreed_posting_campaign_term: false
 > 3. **STEP 3（約2分）**：**「自動レイアウト」** でマップを見やすく整える
 > 4. **STEP 4（約5分）**：**Draw.io / Excel** へエクスポートして「引き継げる構成図＆台帳」にする
 
+### 動画で見たい方はこちら
+
+https://youtube.com/shorts/d1ztcbRMWEE
+
 ---
 
 ## STEP 1（約3分）：インストールと初回起動
