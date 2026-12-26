@@ -4,11 +4,11 @@ tags:
   - ネットワーク監視
   - ひとり情シス
   - TWSNMP
-  - MTR
+  - mtr
   - Smokeping
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-27T04:06:30+09:00'
+id: 1776b39f034f1be2037a
 organization_url_name: null
 slide: false
 ignorePublish: false
